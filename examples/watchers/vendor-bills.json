@@ -1,0 +1,7 @@
+{"items": [
+  {"id": "BILL-1001", "title": "Acme Hosting invoice 1001", "kind": "bill", "counterparty": "Acme Hosting",
+   "amount": 49.0, "due": "2026-12-15", "status": "OPEN", "owner": "me", "notes": "invoice received"},
+  {"id": "BILL-1002", "title": "Globex Domains renewal 1002", "kind": "bill", "counterparty": "Globex Domains",
+   "amount": 18.5, "due": "2026-12-20", "status": "PAID_UNCONFIRMED", "owner": "me",
+   "evidence": ["watcher: card statement shows payment"], "notes": "waiting for receipt"}
+]}
